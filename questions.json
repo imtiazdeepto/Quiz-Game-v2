@@ -1,0 +1,384 @@
+{
+  "questions": [
+    {
+      "type": "MCQ",
+      "question": "What is the size of int in Java?",
+      "optionA": "8 bit",
+      "optionB": "16 bit",
+      "optionC": "32 bit",
+      "optionD": "64 bit",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which keyword is used to inherit a class in Java?",
+      "optionA": "implement",
+      "optionB": "inherits",
+      "optionC": "extends",
+      "optionD": "instanceof",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which of these is NOT a Java primitive type?",
+      "optionA": "int",
+      "optionB": "boolean",
+      "optionC": "String",
+      "optionD": "char",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is the default value of a boolean variable in Java?",
+      "optionA": "true",
+      "optionB": "false",
+      "optionC": "null",
+      "optionD": "0",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which method is the entry point of a Java program?",
+      "optionA": "start()",
+      "optionB": "main()",
+      "optionC": "run()",
+      "optionD": "init()",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which access modifier makes a member accessible only within its own class?",
+      "optionA": "public",
+      "optionB": "protected",
+      "optionC": "private",
+      "optionD": "default",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is the parent class of all classes in Java?",
+      "optionA": "System",
+      "optionB": "Object",
+      "optionC": "Class",
+      "optionD": "Main",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which loop is guaranteed to execute at least once?",
+      "optionA": "for loop",
+      "optionB": "while loop",
+      "optionC": "do-while loop",
+      "optionD": "foreach loop",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which keyword is used to prevent method overriding?",
+      "optionA": "static",
+      "optionB": "final",
+      "optionC": "abstract",
+      "optionD": "private",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which interface is used to handle exceptions?",
+      "optionA": "Throwable",
+      "optionB": "Exception",
+      "optionC": "Error",
+      "optionD": "None",
+      "answer": "A"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is the size of char in Java?",
+      "optionA": "8 bit",
+      "optionB": "16 bit",
+      "optionC": "32 bit",
+      "optionD": "64 bit",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which of these is used to create an object?",
+      "optionA": "new",
+      "optionB": "create",
+      "optionC": "object",
+      "optionD": "instance",
+      "answer": "A"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which collection allows duplicate elements?",
+      "optionA": "Set",
+      "optionB": "Map",
+      "optionC": "List",
+      "optionD": "Queue",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which keyword is used to refer to the current object?",
+      "optionA": "this",
+      "optionB": "super",
+      "optionC": "self",
+      "optionD": "current",
+      "answer": "A"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is the default value of an int variable?",
+      "optionA": "null",
+      "optionB": "0",
+      "optionC": "1",
+      "optionD": "undefined",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which package contains the String class?",
+      "optionA": "java.util",
+      "optionB": "java.io",
+      "optionC": "java.lang",
+      "optionD": "java.text",
+      "answer": "C"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which operator is used for logical AND?",
+      "optionA": "&",
+      "optionB": "&&",
+      "optionC": "AND",
+      "optionD": "and",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is used to handle multiple exceptions?",
+      "optionA": "try-catch",
+      "optionB": "throws",
+      "optionC": "throw",
+      "optionD": "finally",
+      "answer": "A"
+    },
+    {
+      "type": "MCQ",
+      "question": "Which method is used to compare two strings?",
+      "optionA": "compare()",
+      "optionB": "equals()",
+      "optionC": "==",
+      "optionD": "compareTo()",
+      "answer": "B"
+    },
+    {
+      "type": "MCQ",
+      "question": "What is the range of byte data type?",
+      "optionA": "-128 to 127",
+      "optionB": "0 to 255",
+      "optionC": "-256 to 255",
+      "optionD": "0 to 127",
+      "answer": "A"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Java is a platform independent language",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "In Java, == compares the content of two Strings",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "A class can extend multiple classes in Java",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "The final keyword prevents a variable from being changed",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Java supports operator overloading",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "An interface can have constructors in Java",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Static methods can be overridden in Java",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Array index starts from 0 in Java",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "A constructor returns a value",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "String is immutable in Java",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Java is case-sensitive",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Private methods can be accessed outside their class",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "An abstract class can be instantiated",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Java uses automatic garbage collection",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Multiple inheritance is achieved through interfaces",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "The default access modifier is public",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Static variables are shared among all instances",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Break statement is used to exit a loop",
+      "answer": "true"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Continue statement terminates the loop",
+      "answer": "false"
+    },
+    {
+      "type": "TrueFalse",
+      "question": "Exception handling makes code more robust",
+      "answer": "true"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The entry point method in Java is ______",
+      "answer": "main"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "To create objects, we use the ______ keyword",
+      "answer": "new"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ is used to define constants in Java",
+      "answer": "final"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The ______ keyword is used to inherit a class",
+      "answer": "extends"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The ______ keyword is used to implement an interface",
+      "answer": "implements"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ is the parent class of all classes",
+      "answer": "Object"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The ______ access modifier makes members accessible only within the class",
+      "answer": "private"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ is used to handle exceptions in Java",
+      "answer": "try-catch"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The ______ loop executes at least once",
+      "answer": "do-while"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ keyword is used to refer to the current object",
+      "answer": "this"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ keyword is used to refer to the parent class",
+      "answer": "super"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "Java collections are part of ______ package",
+      "answer": "java.util"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ is used to prevent method overriding",
+      "answer": "final"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "An ______ class cannot be instantiated",
+      "answer": "abstract"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ variables are shared among all instances of a class",
+      "answer": "static"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "The size of int in Java is ______ bits",
+      "answer": "32"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ is used to exit from a loop",
+      "answer": "break"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ statement skips the current iteration",
+      "answer": "continue"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "String comparison should be done using ______ method",
+      "answer": "equals"
+    },
+    {
+      "type": "FillInBlank",
+      "question": "______ block is always executed after try-catch",
+      "answer": "finally"
+    }
+  ]
+}
